@@ -1,0 +1,25 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MiPaginaMaestra.master.cs" Inherits="WebApplication2_Practica_.Restricted.MiPaginaMaestra" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <link href="../Content/Site.css" rel="stylesheet" />
+
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <ul>
+                <li><a href="Home.aspx">Home</a></li>
+                <li><a href="Alumnos.aspx">Alumnos</a></li>
+                <li><a href="Profesores.aspx">Profesores</a></li>
+                <li><a href="AcercaDe.aspx">Acerca de</a></li>
+            </ul>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
