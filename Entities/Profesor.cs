@@ -11,5 +11,3 @@
         public int Comision { get; set; }
     }
 }
-
-    
